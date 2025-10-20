@@ -5,64 +5,80 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Todo App</title>
 
-    <link href="https://fonts.googleapis.com/css?family=Lato:300,400,700" rel="stylesheet" />
-    <link rel="stylesheet" href="style.css" type="text/css" media="screen" charset="utf-8" />
+    <link
+      href="https://fonts.googleapis.com/css?family=Lato:300,400,700"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="style.css"
+      type="text/css"
+      media="screen"
+      charset="utf-8"
+    />
   </head>
   <body>
-    <div class="aaa">
-      <img src="./eisenhower-matrix.jpg" />
-      <a class="more_inf" href="https://goal-life.com/page/method/matrix-eisenhower">Want more details&amp;quest;</a>
-    </div>
+    <header class="aaa">
+      <img src="./eisenhower-matrix.jpg" alt="" />
+      <a
+        class="more_inf"
+        href="https://goal-life.com/page/method/matrix-eisenhower"
+      >
+        Want more details&amp;quest;
+      </a>
+    </header>
 
-    <div class="centered-main-page-element">
-      <p id="topSectionForAddingElementToList">
-        <label for="new-task">Add Item</label>
-      </p>
+    <main class="centered-main-page-element">
+      <section id="add-task-section">
+        <h3>Add new task</h3>
+        <form onsubmit="return false">
+          <label for="new-task">Add Item</label>
+          <input id="new-task" class="task" type="text" />
+          <button type="button">Add</button>
+        </form>
+      </section>
 
-      <div class="task-row-wrapper">
-        <input id="new-task" class="task" type="text" />
-        <button>Add</button>
-      </div>
+      <section>
+        <h3>Todo</h3>
+        <ul id="incompleteTasks">
+          <li>
+            <input type="checkbox" />
+            <label class="task">Pay Bills</label>
+            <input type="text" class="task" />
+            <button class="edit">Edit</button>
+            <button class="delete">
+              <img src="./remove.svg" alt="" />
+            </button>
+          </li>
 
-      <h3>Todo</h3>
+          <li class="editMode">
+            <input type="checkbox" />
+            <label class="task">Go Shopping</label>
+            <input type="text" value="Go Shopping" class="task" />
+            <button class="edit">Save</button>
+            <button class="delete">
+              <img src="./remove.svg" alt="" />
+            </button>
+          </li>
+        </ul>
+      </section>
 
-      <ul id="incompleteTasks">
-        <li>
-          <input type="checkbox" />
-          <label class="task">Pay Bills</label>
-          <input type="text" class="task" />
-          <button class="edit">Edit</button>
-          <button class="delete">
-            <img src="./remove.svg" />
-          </button>
-        </li>
+      <section>
+        <h3>Completed</h3>
+        <ul id="completed-tasks">
+          <li>
+            <input type="checkbox" checked />
+            <label class="task">See the Doctor</label>
+            <input type="text" class="task" />
+            <button class="edit">Edit</button>
+            <button class="delete">
+              <img src="./remove.svg" alt="" />
+            </button>
+          </li>
+        </ul>
+      </section>
+    </main>
 
-        <li class="editMode">
-          <input type="checkbox" />
-          <label class="task">Go Shopping</label>
-          <input type="text" value="Go Shopping" class="task" />
-          <button class="edit">Save</button>
-          <button class="delete">
-            <img src="./remove.svg" />
-          </button>
-        </li>
-      </ul>
-
-      <h3>Completed</h3>
-
-      <ul id="completed-tasks">
-        <li>
-          <input type="checkbox" checked />
-          <label class="task">See the Doctor</label>
-          <input type="text" class="task" />
-          <button class="edit">Edit</button>
-          <button class="delete">
-            <img src="./remove.svg" />
-          </button>
-        </li>
-      </ul>
-    </div>
-
-    <script type="text/javascript" src="app.js"></script>
+    <script src="app.js"></script>
   </body>
 </html>
